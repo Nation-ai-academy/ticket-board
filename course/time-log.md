@@ -2,3 +2,4 @@
 
 | Date | Page or call | Minutes |
 | --- | --- | --- |
+| 2026-01-12 | P1.1 and P1.2 | 45 |
