@@ -20,7 +20,9 @@ export default function Page() {
       <div className="columns">
         {columns.map(column => (
           <section className="column" key={column.status} aria-label={column.status}>
-            <h2>{column.status}</h2>
+            <h2>
+              {column.status} <span className="count">{column.count}</span>
+            </h2>
             {column.tickets.length === 0 ? (
               <p className="empty">No tickets here.</p>
             ) : (

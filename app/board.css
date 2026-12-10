@@ -53,6 +53,16 @@ h2 {
   overflow-wrap: anywhere;
 }
 
+.count {
+  margin-left: 0.25rem;
+  padding: 0 0.5rem;
+  border-radius: 1rem;
+  color: #56626a;
+  background: #fff;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
 .tickets {
   display: grid;
   gap: 0.5rem;
