@@ -24,7 +24,7 @@ export default function Page() {
               {column.status} <span className="count">{column.count}</span>
             </h2>
             {column.tickets.length === 0 ? (
-              <p className="empty">No tickets here.</p>
+              <p className="empty">All clear</p>
             ) : (
               <ul className="tickets">
                 {column.tickets.map(ticket => (
